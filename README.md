@@ -89,7 +89,7 @@ npm test
 ## Submission checklist
 
 - [ ] Public GitHub repo (started during the hackathon) with this README
-- [ ] SonarQube Cloud project linked, quality gate **passing** on `main`
+- [x] SonarQube Cloud project linked, quality gate **passing** on `main`: https://sonarcloud.io/project/overview?id=Saque6666_night-crew_shift
 - [ ] `runs/` log showing ≥ 6 hours of autonomous work
 - [ ] Demo video ≤ 3 min: Tirion building it, agents working, pull-the-plug test
 - [ ] Feedback form on Tirion + Omega

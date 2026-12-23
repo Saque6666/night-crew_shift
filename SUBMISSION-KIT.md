@@ -5,7 +5,7 @@ Project: Dependency Night Watch + Tech-Debt Crew (Omega agents, Tirion-ready fix
 
 ## Checklist
 - [ ] Public GitHub repo pushed (main branch)
-- [ ] SonarQube Cloud imported, quality gate PASSED on main, project link copied
+- [x] SonarQube Cloud imported, quality gate PASSED on main: https://sonarcloud.io/project/overview?id=Saque6666_night-crew_shift
 - [ ] Tirion installed + signed in; used visibly in demo
 - [ ] Final runs/ log + morning report committed after 15:47 IST
 - [ ] Demo video ≤3:00 uploaded (YouTube unlisted / Loom), link copied
