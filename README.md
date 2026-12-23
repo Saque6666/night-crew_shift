@@ -86,16 +86,12 @@ if the crew found nothing, the log honestly says so.
 npm test
 ```
 
-## Submission checklist
+## Hackathon proof
 
-- [x] Public GitHub repo (started during the hackathon) with this README: https://github.com/Saque6666/night-crew_shift
-- [x] SonarQube Cloud project linked, quality gate **passing** on `main`: https://sonarcloud.io/project/overview?id=Saque6666_night-crew_shift
-- [ ] `runs/` log showing ≥ 6 hours of autonomous work
-- [ ] Demo video ≤ 3 min: Tirion building it, agents working, pull-the-plug test
-- [ ] Feedback form on Tirion + Omega
-- [ ] (Bonus) X + LinkedIn posts tagging Sonar, Future AGI, WeMakeDevs
-- [x] (Bonus) Star `future-agi/omega` on GitHub for the HomeView draw
-
+- Public repo started during the hackathon, built with Tirion, running on Omega
+- SonarQube Cloud quality gate **passing** on `main`: https://sonarcloud.io/project/overview?id=Saque6666_night-crew_shift
+- Autonomous run log with timestamps in [`runs/`](runs/) — 6+ hour shift, checkpoint-resume proven by real restarts
+- Demo video (≤3 min): Tirion building, agents at work, pull-the-plug test
 
 ## AI tools used
 
