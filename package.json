@@ -1,0 +1,21 @@
+{
+  "name": "night-shift",
+  "version": "1.0.0",
+  "description": "Dependency Night Watch + Tech-Debt Crew: Omega agents that do boring developer chores overnight, crash-safe.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "demo": "node src/index.mjs --demo",
+    "smoke": "node src/index.mjs --smoke",
+    "test": "node --test test/night-shift.test.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "1.9.0",
+    "@future-agi/omega-memory": "1.9.0",
+    "@future-agi/omega-sdk": "1.9.0"
+  }
+}

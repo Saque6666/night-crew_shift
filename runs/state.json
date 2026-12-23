@@ -1,0 +1,42 @@
+{
+  "sessionId": "night-shift-2026-12-23T04-11-52-872Z",
+  "startedAt": "2026-12-23T04:11:52.872Z",
+  "deadlineAt": "2026-12-23T10:16:52.872Z",
+  "logFile": "/home/hatch/workspace/night-shift/runs/night-shift-2026-12-23T04-11-52.log",
+  "reportFile": "/home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md",
+  "targetDir": "/home/hatch/workspace/night-shift/sample-target",
+  "status": "running",
+  "restarts": 1,
+  "cycles": [
+    {
+      "n": 1,
+      "startedAt": "2026-12-23T04:11:52.882Z",
+      "endedAt": "2026-12-23T04:11:54.345Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)",
+      "reporterNote": "Echo: Morning report facts: cycle 1; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting i"
+    },
+    {
+      "n": 2,
+      "startedAt": "2026-12-23T04:29:52.737Z",
+      "endedAt": "2026-12-23T04:29:54.422Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)",
+      "reporterNote": "Echo: Morning report facts: cycle 2; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting i"
+    }
+  ],
+  "currentCycle": null,
+  "lastHeartbeatAt": "2026-12-23T04:34:54.599Z"
+}

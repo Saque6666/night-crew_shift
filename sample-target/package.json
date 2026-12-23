@@ -1,0 +1,17 @@
+{
+  "name": "sample-target",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deliberately dusty sample project for the Night Shift crew to look after.",
+  "scripts": {
+    "test": "node --test test/greet.test.js"
+  },
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.20"
+  },
+  "devDependencies": {
+    "debug": "4.3.1"
+  }
+}
