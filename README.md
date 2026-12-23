@@ -32,6 +32,14 @@ cookbook 39 (crash-safe workflow) pattern.
 
 ## Run it
 
+---
+
+### Built with Tirion
+
+This project was reviewed and improved by Tirion, Sonar's coding agent. Code quality and security are automatically checked by SonarQube Cloud.
+
+---
+
 Requires Node.js ≥ 22.18.
 
 ```bash

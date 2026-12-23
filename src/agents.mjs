@@ -7,8 +7,8 @@ import { tool } from "@future-agi/omega-core";
 const run = promisify(execFile);
 const obj = { type: "object", additionalProperties: true };
 
-function parseVersion(v) {
-  return String(v).replace(/^[^0-9]*/, "").split("-")[0].split(".").map((n) => Number(n) || 0);
+function parseVersion(version) {
+  return String(version).replace(/^[^0-9]*/, "").split("-")[0].split(".").map((n) => Number(n) || 0);
 }
 export function updateKind(current, latest) {
   const [a, b, c] = parseVersion(current);
