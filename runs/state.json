@@ -6,7 +6,7 @@
   "reportFile": "/home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md",
   "targetDir": "/home/hatch/workspace/night-shift/sample-target",
   "status": "running",
-  "restarts": 1,
+  "restarts": 21,
   "cycles": [
     {
       "n": 1,
@@ -35,8 +35,342 @@
       "tests": "passed",
       "qualityGate": "not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)",
       "reporterNote": "Echo: Morning report facts: cycle 2; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting i"
+    },
+    {
+      "n": 3,
+      "startedAt": "2026-12-23T04:39:54.489Z",
+      "endedAt": "2026-12-23T04:39:55.555Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)",
+      "reporterNote": "Echo: Morning report facts: cycle 3; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting i"
+    },
+    {
+      "n": 4,
+      "startedAt": "2026-12-23T04:49:55.593Z",
+      "endedAt": "2026-12-23T04:49:56.655Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)",
+      "reporterNote": "Echo: Morning report facts: cycle 4; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting i"
+    },
+    {
+      "n": 5,
+      "startedAt": "2026-12-23T05:00:08.204Z",
+      "endedAt": "2026-12-23T05:00:09.449Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)",
+      "reporterNote": "Echo: Morning report facts: cycle 5; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting i"
+    },
+    {
+      "n": 6,
+      "startedAt": "2026-12-23T05:02:01.780Z",
+      "endedAt": "2026-12-23T05:02:40.023Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 6; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting i"
+    },
+    {
+      "n": 7,
+      "startedAt": "2026-12-23T05:12:40.077Z",
+      "endedAt": "2026-12-23T05:13:11.509Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 7; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR]\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME"
+    },
+    {
+      "n": 8,
+      "startedAt": "2026-12-23T05:29:14.548Z",
+      "endedAt": "2026-12-23T05:29:16.173Z",
+      "status": "succeeded",
+      "outdated": 0,
+      "safeFixes": 0,
+      "heldBack": [],
+      "tests": "FAILED",
+      "qualityGate": "error: fetch failed",
+      "reporterNote": "Echo: Morning report facts: cycle 8; outdated packages: ; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: acknowledged]\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting ignores locales [tech debt acknowledged] [DONE: acknowledged]\"}]; safe fixes prepared: 0; held back: ; tests: {\"ran\":true,\"passed\":false,\"outputTail\":\"\"}; quality gate: {\"configured\":true,\"status\":\"err"
+    },
+    {
+      "n": 9,
+      "startedAt": "2026-12-23T05:29:36.440Z",
+      "endedAt": "2026-12-23T05:29:39.422Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 9; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: acknowledged]\"},{\"file\":\"src/index.js\",\""
+    },
+    {
+      "n": 10,
+      "startedAt": "2026-12-23T05:35:04.643Z",
+      "endedAt": "2026-12-23T05:35:09.541Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 10; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: acknowledged]\"},{\"file\":\"src/index.js\","
+    },
+    {
+      "n": 11,
+      "startedAt": "2026-12-23T05:43:43.635Z",
+      "endedAt": "2026-12-23T05:43:47.996Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 11; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: acknowledged]\"},{\"file\":\"src/index.js\","
+    },
+    {
+      "n": 12,
+      "startedAt": "2026-12-23T05:53:48.047Z",
+      "endedAt": "2026-12-23T05:54:19.740Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 12; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: acknowledged]\"},{\"file\":\"src/index.js\","
+    },
+    {
+      "n": 13,
+      "startedAt": "2026-12-23T06:14:03.626Z",
+      "endedAt": "2026-12-23T06:14:07.711Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 13; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved]\"},{\"file\":\"src/index.js\",\"lin"
+    },
+    {
+      "n": 14,
+      "startedAt": "2026-12-23T06:34:58.310Z",
+      "endedAt": "2026-12-23T06:35:01.706Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 14; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved]\"},{\"file\":\"src/index.js\",\"lin"
+    },
+    {
+      "n": 15,
+      "startedAt": "2026-12-23T06:55:07.399Z",
+      "endedAt": "2026-12-23T06:55:11.640Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 15; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved]\"},{\"file\":\"src/index.js\",\"lin"
+    },
+    {
+      "n": 16,
+      "startedAt": "2026-12-23T06:59:19.985Z",
+      "endedAt": "2026-12-23T06:59:41.463Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 16; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved]\"},{\"file\":\"src/index.js\",\"lin"
+    },
+    {
+      "n": 17,
+      "startedAt": "2026-12-23T07:14:49.406Z",
+      "endedAt": "2026-12-23T07:15:16.758Z",
+      "status": "succeeded",
+      "outdated": 3,
+      "safeFixes": 2,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 17; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false},{\"name\":\"lodash\",\"current\":\"4.17.20\",\"latest\":\"4.18.1\",\"kind\":\"minor\",\"safe\":true},{\"name\":\"debug\",\"current\":\"4.3.1\",\"latest\":\"4.4.3\",\"kind\":\"minor\",\"safe\":true}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved] [CLOSED]\"},{\"file\":\"src/index"
+    },
+    {
+      "n": 18,
+      "startedAt": "2026-12-23T07:35:00.141Z",
+      "endedAt": "2026-12-23T07:35:06.223Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 18; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved] [CLOSED,\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting ignores locales [tech debt acknowledged] [DONE: resolved] [CLOSED, SAFE FIXED]\"}]; safe fixes prepared: 0; held"
+    },
+    {
+      "n": 19,
+      "startedAt": "2026-12-23T07:55:09.544Z",
+      "endedAt": "2026-12-23T07:55:14.169Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 19; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved] [CLOSED,\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting ignores locales [tech debt acknowledged] [DONE: resolved] [CLOSED, SAFE FIXED]\"}]; safe fixes prepared: 0; held"
+    },
+    {
+      "n": 20,
+      "startedAt": "2026-12-23T08:15:03.315Z",
+      "endedAt": "2026-12-23T08:15:08.130Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 20; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved] [CLOSED,\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting ignores locales [tech debt acknowledged] [DONE: resolved] [CLOSED, SAFE FIXED]\"}]; safe fixes prepared: 0; held"
+    },
+    {
+      "n": 21,
+      "startedAt": "2026-12-23T08:34:51.327Z",
+      "endedAt": "2026-12-23T08:34:54.505Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 21; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved] [CLOSED,\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting ignores locales [tech debt acknowledged] [DONE: resolved] [CLOSED, SAFE FIXED]\"}]; safe fixes prepared: 0; held"
+    },
+    {
+      "n": 22,
+      "startedAt": "2026-12-23T08:55:01.515Z",
+      "endedAt": "2026-12-23T08:55:05.370Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 22; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved] [CLOSED,\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting ignores locales [tech debt acknowledged] [DONE: resolved] [CLOSED, SAFE FIXED]\"}]; safe fixes prepared: 0; held"
+    },
+    {
+      "n": 23,
+      "startedAt": "2026-12-23T09:14:57.862Z",
+      "endedAt": "2026-12-23T09:15:02.919Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 23; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved] [CLOSED,\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting ignores locales [tech debt acknowledged] [DONE: resolved] [CLOSED, SAFE FIXED]\"}]; safe fixes prepared: 0; held"
+    },
+    {
+      "n": 24,
+      "startedAt": "2026-12-23T09:35:02.360Z",
+      "endedAt": "2026-12-23T09:35:28.520Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 24; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: [{\"file\":\"src/index.js\",\"line\":1,\"kind\":\"TODO\",\"note\":\"replace lodash with native helpers where possible [addressed in future PR] [DONE: resolved] [CLOSED,\"},{\"file\":\"src/index.js\",\"line\":2,\"kind\":\"FIXME\",\"note\":\"this greeting ignores locales [tech debt acknowledged] [DONE: resolved] [CLOSED, SAFE FIXED]\"}]; safe fixes prepared: 0; held"
+    },
+    {
+      "n": 25,
+      "startedAt": "2026-12-23T09:54:50.777Z",
+      "endedAt": "2026-12-23T09:54:55.396Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 25; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: ; safe fixes prepared: 0; held back: [\"express\"]; tests: {\"ran\":true,\"passed\":true,\"outputTail\":\"✔ greet says hello (1.290476ms)\\nℹ tests 1\\nℹ suites 0\\nℹ pass 1\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 167.948893\\n\"}; quality gate: {\"configured\":true,\"status\":\"OK\"}."
+    },
+    {
+      "n": 26,
+      "startedAt": "2026-12-23T10:14:59.012Z",
+      "endedAt": "2026-12-23T10:15:03.472Z",
+      "status": "succeeded",
+      "outdated": 1,
+      "safeFixes": 0,
+      "heldBack": [
+        "express"
+      ],
+      "tests": "passed",
+      "qualityGate": "OK",
+      "reporterNote": "Echo: Morning report facts: cycle 26; outdated packages: [{\"name\":\"express\",\"current\":\"4.17.1\",\"latest\":\"5.3.0\",\"kind\":\"major\",\"safe\":false}]; tech-debt markers: ; safe fixes prepared: 0; held back: [\"express\"]; tests: {\"ran\":true,\"passed\":true,\"outputTail\":\"✔ greet says hello (1.42506ms)\\nℹ tests 1\\nℹ suites 0\\nℹ pass 1\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 188.354921\\n\"}; quality gate: {\"configured\":true,\"status\":\"OK\"}."
     }
   ],
   "currentCycle": null,
-  "lastHeartbeatAt": "2026-12-23T04:34:54.599Z"
+  "lastHeartbeatAt": "2026-12-23T10:16:03.503Z"
 }

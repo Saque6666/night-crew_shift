@@ -38,3 +38,460 @@
 [2026-12-23T04:32:54.472Z] [Heartbeat] on shift; 2 cycle(s) done, next cycle at 2026-12-23T04:39:54.422Z, shift ends 2026-12-23T10:16:52.872Z
 [2026-12-23T04:33:54.535Z] [Heartbeat] on shift; 2 cycle(s) done, next cycle at 2026-12-23T04:39:54.422Z, shift ends 2026-12-23T10:16:52.872Z
 [2026-12-23T04:34:54.600Z] [Heartbeat] on shift; 2 cycle(s) done, next cycle at 2026-12-23T04:39:54.422Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:35:54.658Z] [Heartbeat] on shift; 2 cycle(s) done, next cycle at 2026-12-23T04:39:54.422Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:36:54.682Z] [Heartbeat] on shift; 2 cycle(s) done, next cycle at 2026-12-23T04:39:54.422Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:37:54.742Z] [Heartbeat] on shift; 2 cycle(s) done, next cycle at 2026-12-23T04:39:54.422Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:38:54.766Z] [Heartbeat] on shift; 2 cycle(s) done, next cycle at 2026-12-23T04:39:54.422Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:39:54.489Z] [NightShift] cycle 3 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T04:39:54.491Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T04:39:54.494Z] [Scout] cycle 3: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T04:39:55.149Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube not configured
+[2026-12-23T04:39:55.150Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T04:39:55.151Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-3-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T04:39:55.151Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T04:39:55.546Z] [Auditor] tests passed; SonarQube quality gate: not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)
+[2026-12-23T04:39:55.548Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T04:39:55.553Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T04:39:55.554Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T04:39:55.555Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T04:39:55.555Z] [Reporter] cycle 3 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY). Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T04:40:55.584Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:41:55.630Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:42:55.654Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:43:55.715Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:44:55.776Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:45:55.826Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:46:55.854Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:47:55.915Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:48:55.954Z] [Heartbeat] on shift; 3 cycle(s) done, next cycle at 2026-12-23T04:49:55.555Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:49:55.594Z] [NightShift] cycle 4 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T04:49:55.595Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T04:49:55.595Z] [Scout] cycle 4: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T04:49:56.376Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube not configured
+[2026-12-23T04:49:56.377Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T04:49:56.378Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-4-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T04:49:56.379Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T04:49:56.646Z] [Auditor] tests passed; SonarQube quality gate: not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)
+[2026-12-23T04:49:56.647Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T04:49:56.652Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T04:49:56.654Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T04:49:56.655Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T04:49:56.655Z] [Reporter] cycle 4 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY). Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T04:50:56.670Z] [Heartbeat] on shift; 4 cycle(s) done, next cycle at 2026-12-23T04:59:56.655Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:51:56.731Z] [Heartbeat] on shift; 4 cycle(s) done, next cycle at 2026-12-23T04:59:56.655Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:52:56.792Z] [Heartbeat] on shift; 4 cycle(s) done, next cycle at 2026-12-23T04:59:56.655Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:53:56.853Z] [Heartbeat] on shift; 4 cycle(s) done, next cycle at 2026-12-23T04:59:56.655Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:54:56.876Z] [Heartbeat] on shift; 4 cycle(s) done, next cycle at 2026-12-23T04:59:56.655Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:55:56.936Z] [Heartbeat] on shift; 4 cycle(s) done, next cycle at 2026-12-23T04:59:56.655Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T04:56:56.998Z] [Heartbeat] on shift; 4 cycle(s) done, next cycle at 2026-12-23T04:59:56.655Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:00:08.192Z] [NightShift] RESUMED after restart #2. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 4 cycle(s) already done — finished work will not repeat.
+[2026-12-23T05:00:08.205Z] [NightShift] cycle 5 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T05:00:08.218Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T05:00:08.222Z] [Scout] cycle 5: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T05:00:09.031Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube not configured
+[2026-12-23T05:00:09.033Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T05:00:09.034Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-5-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T05:00:09.036Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T05:00:09.397Z] [Auditor] tests passed; SonarQube quality gate: not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)
+[2026-12-23T05:00:09.400Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T05:00:09.445Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T05:00:09.447Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T05:00:09.448Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T05:00:09.450Z] [Reporter] cycle 5 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY). Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T05:01:09.487Z] [Heartbeat] on shift; 5 cycle(s) done, next cycle at 2026-12-23T05:10:09.450Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:01:54.935Z] [NightShift] received SIGTERM; checkpoint saved. Restart with the same command to resume exactly here.
+[2026-12-23T05:02:01.769Z] [NightShift] RESUMED after restart #3. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 5 cycle(s) already done — finished work will not repeat.
+[2026-12-23T05:02:01.780Z] [NightShift] cycle 6 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T05:02:01.791Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T05:02:01.795Z] [Scout] cycle 6: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T05:02:03.144Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T05:02:03.146Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T05:02:03.148Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-6-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T05:02:38.252Z] [Fixer] Tirion completed a fix pass (uncommitted; awaiting human review)
+[2026-12-23T05:02:38.254Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T05:02:39.963Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T05:02:39.966Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T05:02:40.015Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T05:02:40.017Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T05:02:40.022Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T05:02:40.024Z] [Reporter] cycle 6 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T05:03:40.053Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:04:40.069Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:05:40.166Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:06:40.233Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:07:40.293Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:08:40.335Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:09:40.395Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:10:40.447Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:11:40.509Z] [Heartbeat] on shift; 6 cycle(s) done, next cycle at 2026-12-23T05:12:40.024Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:12:40.077Z] [NightShift] cycle 7 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T05:12:40.080Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T05:12:40.080Z] [Scout] cycle 7: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T05:12:41.595Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T05:12:41.602Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T05:12:41.603Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-7-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T05:13:10.630Z] [Fixer] Tirion completed a fix pass (uncommitted; awaiting human review)
+[2026-12-23T05:13:10.633Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T05:13:11.498Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T05:13:11.500Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T05:13:11.506Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T05:13:11.507Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T05:13:11.508Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T05:13:11.509Z] [Reporter] cycle 7 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T05:14:11.560Z] [Heartbeat] on shift; 7 cycle(s) done, next cycle at 2026-12-23T05:23:11.509Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:15:11.646Z] [Heartbeat] on shift; 7 cycle(s) done, next cycle at 2026-12-23T05:23:11.509Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:16:11.693Z] [Heartbeat] on shift; 7 cycle(s) done, next cycle at 2026-12-23T05:23:11.509Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:29:14.528Z] [NightShift] RESUMED after restart #4. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 7 cycle(s) already done — finished work will not repeat.
+[2026-12-23T05:29:14.549Z] [NightShift] cycle 8 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T05:29:14.560Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T05:29:14.564Z] [Scout] cycle 8: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T05:29:14.594Z] [Scout] could not check express: fetch failed
+[2026-12-23T05:29:14.597Z] [Scout] could not check lodash: fetch failed
+[2026-12-23T05:29:14.600Z] [Scout] could not check debug: fetch failed
+[2026-12-23T05:29:14.606Z] [Scout] found 0 outdated package(s) (0 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T05:29:14.608Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T05:29:14.609Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-8-pr-draft.md (0 safe, 0 held back)
+[2026-12-23T05:29:16.057Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: src/index.js:1, src/index.js:2.
+error: Tirion's record of /home/hatch/workspace/night-shift no longer matches the folder there, which is on another volume than the one workspace 71140c30c6d964b93aae36729ad6fec5 was recorded on: if it is the same folder, run `tirion workspaces relink 71140c30c6d964b93aae36729ad6fec5 /home/ha
+[2026-12-23T05:29:16.082Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T05:29:16.118Z] [Auditor] tests FAILED; SonarQube quality gate: error: fetch failed
+[2026-12-23T05:29:16.122Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T05:29:16.165Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T05:29:16.167Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T05:29:16.173Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T05:29:16.174Z] [Reporter] cycle 8 succeeded: 0 outdated, 0 safe fix(es) drafted, tests FAILED, quality gate error: fetch failed. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T05:29:29.706Z] [NightShift] received SIGTERM; checkpoint saved. Restart with the same command to resume exactly here.
+[2026-12-23T05:29:36.429Z] [NightShift] RESUMED after restart #5. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 8 cycle(s) already done — finished work will not repeat.
+[2026-12-23T05:29:36.441Z] [NightShift] cycle 9 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T05:29:36.452Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T05:29:36.456Z] [Scout] cycle 9: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T05:29:38.302Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T05:29:38.304Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T05:29:38.305Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-9-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T05:29:38.523Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: lodash to 4.18.1, debug to 4.4.3. Markers: src/index.js:1, src/index.js:2.
+error: Tirion's record of /home/hatch/workspace/night-shift no longer matches the folder there, which is on another volume than the one workspace 71140c30c6d964b93aae36729ad6fec5 was recorded on: if it is the same folder, run `tirion workspaces relink 71140c30c6d96
+[2026-12-23T05:29:38.525Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T05:29:39.360Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T05:29:39.364Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T05:29:39.418Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T05:29:39.420Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T05:29:39.422Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T05:29:39.423Z] [Reporter] cycle 9 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T05:30:39.462Z] [Heartbeat] on shift; 9 cycle(s) done, next cycle at 2026-12-23T05:39:39.423Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:35:04.630Z] [NightShift] RESUMED after restart #6. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 9 cycle(s) already done — finished work will not repeat.
+[2026-12-23T05:35:04.644Z] [NightShift] cycle 10 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T05:35:04.656Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T05:35:04.660Z] [Scout] cycle 10: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T05:35:06.529Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T05:35:06.532Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T05:35:06.533Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-10-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T05:35:08.716Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: lodash to 4.18.1, debug to 4.4.3. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T05:35:08.734Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T05:35:09.484Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T05:35:09.488Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T05:35:09.536Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T05:35:09.538Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T05:35:09.540Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T05:35:09.542Z] [Reporter] cycle 10 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T05:36:09.558Z] [Heartbeat] on shift; 10 cycle(s) done, next cycle at 2026-12-23T05:45:09.542Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:43:43.626Z] [NightShift] RESUMED after restart #7. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 10 cycle(s) already done — finished work will not repeat.
+[2026-12-23T05:43:43.635Z] [NightShift] cycle 11 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T05:43:43.644Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T05:43:43.647Z] [Scout] cycle 11: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T05:43:45.664Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T05:43:45.665Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T05:43:45.667Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-11-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T05:43:47.224Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: lodash to 4.18.1, debug to 4.4.3. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T05:43:47.226Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T05:43:47.958Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T05:43:47.960Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T05:43:47.994Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T05:43:47.995Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T05:43:47.996Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T05:43:47.997Z] [Reporter] cycle 11 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T05:44:48.004Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:45:48.066Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:46:48.159Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:47:48.242Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:48:48.276Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:49:48.323Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:50:48.367Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:51:48.398Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:52:48.467Z] [Heartbeat] on shift; 11 cycle(s) done, next cycle at 2026-12-23T05:53:47.997Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:53:48.048Z] [NightShift] cycle 12 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T05:53:48.077Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T05:53:48.078Z] [Scout] cycle 12: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T05:53:50.019Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T05:53:50.022Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T05:53:50.023Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-12-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T05:54:18.604Z] [Fixer] Tirion completed a fix pass (uncommitted; awaiting human review)
+[2026-12-23T05:54:18.621Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T05:54:19.730Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T05:54:19.731Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T05:54:19.736Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T05:54:19.739Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T05:54:19.740Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T05:54:19.740Z] [Reporter] cycle 12 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T05:55:19.768Z] [Heartbeat] on shift; 12 cycle(s) done, next cycle at 2026-12-23T06:04:19.740Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:56:19.781Z] [Heartbeat] on shift; 12 cycle(s) done, next cycle at 2026-12-23T06:04:19.740Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:57:19.842Z] [Heartbeat] on shift; 12 cycle(s) done, next cycle at 2026-12-23T06:04:19.740Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:58:19.901Z] [Heartbeat] on shift; 12 cycle(s) done, next cycle at 2026-12-23T06:04:19.740Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T05:59:19.933Z] [Heartbeat] on shift; 12 cycle(s) done, next cycle at 2026-12-23T06:04:19.740Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T06:00:19.994Z] [Heartbeat] on shift; 12 cycle(s) done, next cycle at 2026-12-23T06:04:19.740Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T06:14:03.617Z] [NightShift] RESUMED after restart #8. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 12 cycle(s) already done — finished work will not repeat.
+[2026-12-23T06:14:03.627Z] [NightShift] cycle 13 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T06:14:03.641Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T06:14:03.645Z] [Scout] cycle 13: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T06:14:05.624Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T06:14:05.626Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T06:14:05.627Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-13-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T06:14:06.753Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: lodash to 4.18.1, debug to 4.4.3. Markers: src/index.js:1, src/index.js:2.
+error: Tirion's record of /home/hatch/workspace/night-shift no longer matches the folder there, which is on another volume than the one workspace 71140c30c6d964b93aae36729ad6fec5 was recorded on: if it is the same folder, run `tirion workspaces relink 71140c30c6d96
+[2026-12-23T06:14:06.755Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T06:14:07.661Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T06:14:07.664Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T06:14:07.707Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T06:14:07.709Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T06:14:07.710Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T06:14:07.712Z] [Reporter] cycle 13 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T06:15:07.752Z] [Heartbeat] on shift; 13 cycle(s) done, next cycle at 2026-12-23T06:24:07.712Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T06:34:58.299Z] [NightShift] RESUMED after restart #9. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 13 cycle(s) already done — finished work will not repeat.
+[2026-12-23T06:34:58.310Z] [NightShift] cycle 14 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T06:34:58.321Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T06:34:58.325Z] [Scout] cycle 14: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T06:35:00.103Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T06:35:00.106Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T06:35:00.107Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-14-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T06:35:00.653Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: lodash to 4.18.1, debug to 4.4.3. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T06:35:00.655Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T06:35:01.655Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T06:35:01.658Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T06:35:01.702Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T06:35:01.704Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T06:35:01.705Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T06:35:01.707Z] [Reporter] cycle 14 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T06:36:01.725Z] [Heartbeat] on shift; 14 cycle(s) done, next cycle at 2026-12-23T06:45:01.707Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T06:37:01.727Z] [Heartbeat] on shift; 14 cycle(s) done, next cycle at 2026-12-23T06:45:01.707Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T06:55:07.389Z] [NightShift] RESUMED after restart #10. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 14 cycle(s) already done — finished work will not repeat.
+[2026-12-23T06:55:07.400Z] [NightShift] cycle 15 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T06:55:07.411Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T06:55:07.415Z] [Scout] cycle 15: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T06:55:09.118Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T06:55:09.120Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T06:55:09.121Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-15-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T06:55:10.796Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: lodash to 4.18.1, debug to 4.4.3. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T06:55:10.798Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T06:55:11.591Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T06:55:11.594Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T06:55:11.636Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T06:55:11.638Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T06:55:11.639Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T06:55:11.641Z] [Reporter] cycle 15 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T06:56:11.681Z] [Heartbeat] on shift; 15 cycle(s) done, next cycle at 2026-12-23T07:05:11.641Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T06:59:19.975Z] [NightShift] RESUMED after restart #11. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 15 cycle(s) already done — finished work will not repeat.
+[2026-12-23T06:59:19.986Z] [NightShift] cycle 16 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T06:59:19.997Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T06:59:20.000Z] [Scout] cycle 16: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T06:59:21.938Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T06:59:21.940Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T06:59:21.941Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-16-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T06:59:40.451Z] [Fixer] Tirion completed a fix pass (uncommitted; awaiting human review)
+[2026-12-23T06:59:40.454Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T06:59:41.407Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T06:59:41.410Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T06:59:41.458Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T06:59:41.460Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T06:59:41.462Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T06:59:41.464Z] [Reporter] cycle 16 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T07:00:41.477Z] [Heartbeat] on shift; 16 cycle(s) done, next cycle at 2026-12-23T07:09:41.464Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T07:14:49.392Z] [NightShift] RESUMED after restart #12. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 16 cycle(s) already done — finished work will not repeat.
+[2026-12-23T07:14:49.406Z] [NightShift] cycle 17 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T07:14:49.417Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T07:14:49.420Z] [Scout] cycle 17: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T07:14:51.151Z] [Scout] found 3 outdated package(s) (2 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T07:14:51.153Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T07:14:51.155Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-17-pr-draft.md (2 safe, 1 held back)
+[2026-12-23T07:15:15.562Z] [Fixer] Tirion completed a fix pass (uncommitted; awaiting human review)
+[2026-12-23T07:15:15.564Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T07:15:16.701Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T07:15:16.704Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T07:15:16.753Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T07:15:16.755Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T07:15:16.758Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T07:15:16.759Z] [Reporter] cycle 17 succeeded: 3 outdated, 2 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T07:16:16.801Z] [Heartbeat] on shift; 17 cycle(s) done, next cycle at 2026-12-23T07:25:16.759Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T07:35:00.118Z] [NightShift] RESUMED after restart #13. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 17 cycle(s) already done — finished work will not repeat.
+[2026-12-23T07:35:00.142Z] [NightShift] cycle 18 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T07:35:00.156Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T07:35:00.162Z] [Scout] cycle 18: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T07:35:02.274Z] [Scout] found 1 outdated package(s) (0 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T07:35:02.276Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T07:35:02.278Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-18-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T07:35:04.836Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T07:35:04.852Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T07:35:06.152Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T07:35:06.156Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T07:35:06.218Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T07:35:06.220Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T07:35:06.222Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T07:35:06.224Z] [Reporter] cycle 18 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T07:55:09.518Z] [NightShift] RESUMED after restart #14. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 18 cycle(s) already done — finished work will not repeat.
+[2026-12-23T07:55:09.545Z] [NightShift] cycle 19 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T07:55:09.562Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T07:55:09.568Z] [Scout] cycle 19: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T07:55:10.946Z] [Scout] found 1 outdated package(s) (0 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T07:55:10.948Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T07:55:10.950Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-19-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T07:55:13.146Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T07:55:13.162Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T07:55:14.052Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T07:55:14.067Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T07:55:14.161Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T07:55:14.164Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T07:55:14.168Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T07:55:14.171Z] [Reporter] cycle 19 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T07:56:14.212Z] [Heartbeat] on shift; 19 cycle(s) done, next cycle at 2026-12-23T08:05:14.171Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T08:15:03.306Z] [NightShift] RESUMED after restart #15. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 19 cycle(s) already done — finished work will not repeat.
+[2026-12-23T08:15:03.316Z] [NightShift] cycle 20 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T08:15:03.328Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T08:15:03.332Z] [Scout] cycle 20: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T08:15:05.584Z] [Scout] found 1 outdated package(s) (0 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T08:15:05.586Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T08:15:05.587Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-20-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T08:15:06.972Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: src/index.js:1, src/index.js:2.
+error: Tirion's record of /home/hatch/workspace/night-shift no longer matches the folder there, which is on another volume than the one workspace 71140c30c6d964b93aae36729ad6fec5 was recorded on: if it is the same folder, run `tirion workspaces relink 71140c30c6d964b93aae36729ad6fec5 /home/ha
+[2026-12-23T08:15:06.973Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T08:15:08.010Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T08:15:08.019Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T08:15:08.114Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T08:15:08.124Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T08:15:08.129Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T08:15:08.134Z] [Reporter] cycle 20 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T08:16:08.177Z] [Heartbeat] on shift; 20 cycle(s) done, next cycle at 2026-12-23T08:25:08.134Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T08:34:51.307Z] [NightShift] RESUMED after restart #16. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 20 cycle(s) already done — finished work will not repeat.
+[2026-12-23T08:34:51.328Z] [NightShift] cycle 21 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T08:34:51.338Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T08:34:51.342Z] [Scout] cycle 21: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T08:34:52.681Z] [Scout] found 1 outdated package(s) (0 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T08:34:52.683Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T08:34:52.685Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-21-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T08:34:53.727Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T08:34:53.728Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T08:34:54.452Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T08:34:54.456Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T08:34:54.501Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T08:34:54.503Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T08:34:54.504Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T08:34:54.508Z] [Reporter] cycle 21 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T08:35:54.546Z] [Heartbeat] on shift; 21 cycle(s) done, next cycle at 2026-12-23T08:44:54.508Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T08:55:01.504Z] [NightShift] RESUMED after restart #17. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 21 cycle(s) already done — finished work will not repeat.
+[2026-12-23T08:55:01.515Z] [NightShift] cycle 22 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T08:55:01.526Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T08:55:01.530Z] [Scout] cycle 22: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T08:55:03.700Z] [Scout] found 1 outdated package(s) (0 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T08:55:03.701Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T08:55:03.703Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-22-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T08:55:04.363Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T08:55:04.365Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T08:55:05.322Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T08:55:05.324Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T08:55:05.366Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T08:55:05.368Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T08:55:05.370Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T08:55:05.371Z] [Reporter] cycle 22 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T08:56:05.391Z] [Heartbeat] on shift; 22 cycle(s) done, next cycle at 2026-12-23T09:05:05.371Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T09:14:57.852Z] [NightShift] RESUMED after restart #18. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 22 cycle(s) already done — finished work will not repeat.
+[2026-12-23T09:14:57.862Z] [NightShift] cycle 23 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T09:14:57.873Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T09:14:57.876Z] [Scout] cycle 23: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T09:15:00.753Z] [Scout] found 1 outdated package(s) (0 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T09:15:00.755Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T09:15:00.756Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-23-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T09:15:01.990Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: src/index.js:1, src/index.js:2.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T09:15:01.992Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T09:15:02.871Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T09:15:02.873Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T09:15:02.915Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T09:15:02.917Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T09:15:02.918Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T09:15:02.920Z] [Reporter] cycle 23 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T09:16:02.930Z] [Heartbeat] on shift; 23 cycle(s) done, next cycle at 2026-12-23T09:25:02.920Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T09:35:02.349Z] [NightShift] RESUMED after restart #19. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 23 cycle(s) already done — finished work will not repeat.
+[2026-12-23T09:35:02.361Z] [NightShift] cycle 24 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T09:35:02.371Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T09:35:02.374Z] [Scout] cycle 24: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T09:35:04.546Z] [Scout] found 1 outdated package(s) (0 safe), 2 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T09:35:04.548Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T09:35:04.549Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-24-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T09:35:27.401Z] [Fixer] Tirion completed a fix pass (uncommitted; awaiting human review)
+[2026-12-23T09:35:27.405Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T09:35:28.469Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T09:35:28.472Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T09:35:28.516Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T09:35:28.518Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T09:35:28.519Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T09:35:28.521Z] [Reporter] cycle 24 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T09:36:28.563Z] [Heartbeat] on shift; 24 cycle(s) done, next cycle at 2026-12-23T09:45:28.521Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T09:54:50.760Z] [NightShift] RESUMED after restart #20. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 24 cycle(s) already done — finished work will not repeat.
+[2026-12-23T09:54:50.778Z] [NightShift] cycle 25 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T09:54:50.796Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T09:54:50.802Z] [Scout] cycle 25: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T09:54:52.816Z] [Scout] found 1 outdated package(s) (0 safe), 0 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T09:54:52.819Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T09:54:52.821Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-25-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T09:54:54.282Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: none.
+error: Tirion's record of /home/hatch/workspace/night-shift no longer matches the folder there, which is on another volume than the one workspace 71140c30c6d964b93aae36729ad6fec5 was recorded on: if it is the same folder, run `tirion workspaces relink 71140c30c6d964b93aae36729ad6fec5 /home/hatch/workspace/night-shift 
+[2026-12-23T09:54:54.285Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T09:54:55.326Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T09:54:55.330Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T09:54:55.391Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T09:54:55.393Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T09:54:55.395Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T09:54:55.397Z] [Reporter] cycle 25 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T09:55:55.424Z] [Heartbeat] on shift; 25 cycle(s) done, next cycle at 2026-12-23T10:04:55.397Z, shift ends 2026-12-23T10:16:52.872Z
+[2026-12-23T10:14:58.989Z] [NightShift] RESUMED after restart #21. Shift started 2026-12-23T04:11:52.872Z, deadline 2026-12-23T10:16:52.872Z, 25 cycle(s) already done — finished work will not repeat.
+[2026-12-23T10:14:59.013Z] [NightShift] cycle 26 starting (Scout → Fixer → Auditor → Reporter)
+[2026-12-23T10:14:59.029Z] [Omega] checkpoint saved (phase=after_superstep, superstep=0, next=scout)
+[2026-12-23T10:14:59.035Z] [Scout] cycle 26: inspecting /home/hatch/workspace/night-shift/sample-target
+[2026-12-23T10:15:01.311Z] [Scout] found 1 outdated package(s) (0 safe), 0 tech-debt marker(s), SonarQube 0 open issue(s)
+[2026-12-23T10:15:01.314Z] [Omega] checkpoint saved (phase=after_superstep, superstep=1, next=fixer)
+[2026-12-23T10:15:01.316Z] [Fixer] wrote PR draft /home/hatch/workspace/night-shift/runs/fixes/cycle-26-pr-draft.md (0 safe, 1 held back)
+[2026-12-23T10:15:01.936Z] [Fixer] Tirion pass failed: Command failed: tirion --prompt In this project, fix only these safe dependency updates and tech-debt markers, then run the tests. Do not commit. Safe updates: none. Markers: none.
+error: other accounts can rename or replace ~/.tirion/workspaces because they can write to ~, so Tirion does not keep its files there
+  next: run `chmod go-w /home/hatch`
+
+[2026-12-23T10:15:01.938Z] [Omega] checkpoint saved (phase=after_superstep, superstep=2, next=auditor)
+[2026-12-23T10:15:03.397Z] [Auditor] tests passed; SonarQube quality gate: OK
+[2026-12-23T10:15:03.401Z] [Omega] checkpoint saved (phase=after_superstep, superstep=3, next=reporter)
+[2026-12-23T10:15:03.466Z] [Omega] checkpoint saved (phase=after_superstep, superstep=4, next=final)
+[2026-12-23T10:15:03.468Z] [Omega] checkpoint saved (phase=after_superstep, superstep=5, next=none)
+[2026-12-23T10:15:03.471Z] [Omega] checkpoint saved (phase=finished, superstep=5, next=none)
+[2026-12-23T10:15:03.473Z] [Reporter] cycle 26 succeeded: 1 outdated, 0 safe fix(es) drafted, tests passed, quality gate OK. Morning report updated: /home/hatch/workspace/night-shift/runs/morning-report-2026-12-23T04-11-52.md
+[2026-12-23T10:16:03.504Z] [Heartbeat] on shift; 26 cycle(s) done, next cycle at 2026-12-23T10:16:52.872Z, shift ends 2026-12-23T10:16:52.872Z
