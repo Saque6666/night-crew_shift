@@ -43,11 +43,11 @@ function scanTechDebt(dir, root = dir, hits = []) {
 }
 
 async function sonarIssues(env) {
-  if (!env.SONAR_TOKEN || !env.SONAR_PROJECT_KEY) return { configured: false, issues: [] };
+  if (!env.SONAR_PROJECT_KEY) return { configured: false, issues: [] }; // public SonarQube Cloud projects are readable without a token
   const host = env.SONAR_HOST_URL ?? "https://sonarcloud.io";
   const auth = Buffer.from(`${env.SONAR_TOKEN}:`).toString("base64");
   const url = `${host}/api/issues/search?componentKeys=${encodeURIComponent(env.SONAR_PROJECT_KEY)}&resolved=false&ps=50`;
-  const res = await fetch(url, { headers: { authorization: `Basic ${auth}` }, signal: AbortSignal.timeout(20_000) });
+  const res = await fetch(url, { headers: env.SONAR_TOKEN ? { authorization: `Basic ${auth}` } : {}, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) return { configured: true, error: `SonarQube API ${res.status}`, issues: [] };
   const body = await res.json();
   return {
@@ -150,13 +150,13 @@ export function createCrew(ctx) {
           tests = { ran: true, passed: false, outputTail: String(e.stdout ?? e.message).slice(-1000) };
         }
       }
-      let qualityGate = { configured: config.sonarConfigured, status: config.sonarConfigured ? "unknown" : "not configured (set SONAR_TOKEN + SONAR_PROJECT_KEY)" };
+      let qualityGate = { configured: config.sonarConfigured, status: config.sonarConfigured ? "unknown" : "not configured (set SONAR_PROJECT_KEY)" };
       if (config.sonarConfigured) {
         try {
           const host = env.SONAR_HOST_URL ?? "https://sonarcloud.io";
           const auth = Buffer.from(`${env.SONAR_TOKEN}:`).toString("base64");
           const res = await fetch(`${host}/api/qualitygates/project_status?projectKey=${encodeURIComponent(env.SONAR_PROJECT_KEY)}`,
-            { headers: { authorization: `Basic ${auth}` }, signal: AbortSignal.timeout(20_000) });
+            { headers: env.SONAR_TOKEN ? { authorization: `Basic ${auth}` } : {}, signal: AbortSignal.timeout(20_000) });
           qualityGate.status = res.ok ? (await res.json()).projectStatus?.status ?? "unknown" : `API ${res.status}`;
         } catch (e) { qualityGate.status = `error: ${e.message}`; }
       }

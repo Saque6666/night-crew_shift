@@ -30,7 +30,7 @@ export function parseConfig(argv = process.argv.slice(2), env = process.env) {
     targetDir: resolve(args.get("target") ?? env.NIGHT_SHIFT_TARGET ?? "sample-target"),
     runsDir: resolve(args.get("runs") ?? env.NIGHT_SHIFT_RUNS_DIR ?? "runs"),
     useTirion: env.NIGHT_SHIFT_TIRION === "1",
-    sonarConfigured: Boolean(env.SONAR_TOKEN && env.SONAR_PROJECT_KEY),
+    sonarConfigured: Boolean(env.SONAR_PROJECT_KEY), // token optional for public projects
     liveModel: env.OMEGA_LIVE_MODEL ?? null,
   };
 }
