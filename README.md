@@ -88,10 +88,19 @@ npm test
 
 ## Submission checklist
 
-- [ ] Public GitHub repo (started during the hackathon) with this README
+- [x] Public GitHub repo (started during the hackathon) with this README: https://github.com/Saque6666/night-crew_shift
 - [x] SonarQube Cloud project linked, quality gate **passing** on `main`: https://sonarcloud.io/project/overview?id=Saque6666_night-crew_shift
 - [ ] `runs/` log showing ≥ 6 hours of autonomous work
 - [ ] Demo video ≤ 3 min: Tirion building it, agents working, pull-the-plug test
 - [ ] Feedback form on Tirion + Omega
 - [ ] (Bonus) X + LinkedIn posts tagging Sonar, Future AGI, WeMakeDevs
-- [ ] (Bonus) Star `future-agi/omega` on GitHub for the HomeView draw
+- [x] (Bonus) Star `future-agi/omega` on GitHub for the HomeView draw
+
+
+## AI tools used
+
+- **Tirion** (Sonar's coding agent, signed in with GitHub Copilot) — reviewed
+  and improved this code; see `runs/tirion-session.log`.
+- **Omega** (Future AGI) — the agent framework the crew runs on.
+- **Muse (Baz)**, Meta's personal AI agent — helped scaffold the project,
+  set up SonarQube Cloud, and produce the demo video.
